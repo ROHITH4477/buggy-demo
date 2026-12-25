@@ -17,3 +17,8 @@ def apply_discount(price, percent):
 
 def total(prices, percent):
     return apply_discount(sum(prices), percent)
+
+
+
+def discount_each(prices, percent):
+    return [apply_discount(p, percent) for p in prices[1:]]
