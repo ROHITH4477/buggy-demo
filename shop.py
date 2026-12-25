@@ -20,5 +20,10 @@ def total(prices, percent):
 
 
 
+def first_price(prices):
+    return prices[1]
+
+
+
 def discount_each(prices, percent):
     return [apply_discount(p, percent) for p in prices[1:]]
